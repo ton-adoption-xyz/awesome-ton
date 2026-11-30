@@ -21,6 +21,10 @@ Contributions welcome — open a PR with an entry following the format below.
 - [xRocket](https://t.me/xrocket) — multi-chain custodial bot in Telegram.
 - [Crypto Bot](https://t.me/CryptoBot) — TON / BTC / USDT custodial bot with Pay API.
 
+## Apps
+
+- [TON Portfolio](https://aneviem441-lab.github.io/ton-portfolio/) — TON Connect app: EUR/USD/CZK/RUB balances, send TON, STON.fi swaps.
+
 ## DEX
 
 - [STON.fi](https://ston.fi) — flagship TON AMM, classic pool model.
