@@ -20,6 +20,7 @@ Contributions welcome — open a PR with an entry following the format below.
 - [@Wallet](https://wallet.tg) — official Telegram custodial wallet.
 - [xRocket](https://t.me/xrocket) — multi-chain custodial bot in Telegram.
 - [Crypto Bot](https://t.me/CryptoBot) — TON / BTC / USDT custodial bot with Pay API.
+- [IMBA Wallet](https://t.me/imbawallet_bot) — TON / USDT (TON & TRC-20) / BTC Telegram Mini App and web wallet (`https://imbawallet.com`) with virtual Visa/Mastercard cards (Apple Pay/Google Pay), 150+ country travel eSIMs, ~20,000 gift cards, and Ed25519 Agent API/MCP.
 
 ## DEX
 
